@@ -1,0 +1,60 @@
+:root {
+  --color-primario: #1e293b;
+  --color-acento: #2563eb;
+  --color-fondo: #f8fafc;
+  --color-texto: #0f172a;
+}
+
+.tarjeta-app {
+  font-family: system-ui, -apple-system, sans-serif;
+  max-width: 420px;
+  margin: 20px auto;
+  padding: 24px;
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  border-radius: 12px;
+  border-top: 5px solid var(--color-acento);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.tarjeta-app header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.etiqueta {
+  background-color: var(--color-acento);
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.tarjeta-app h3 {
+  margin: 0 0 8px 0;
+  color: var(--color-primario);
+  font-size: 1.4rem;
+}
+
+.tarjeta-app p {
+  line-height: 1.5;
+  margin-bottom: 16px;
+}
+
+.boton-app {
+  display: inline-block;
+  background-color: var(--color-primario);
+  color: #ffffff;
+  text-decoration: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+.boton-app:hover {
+  background-color: var(--color-acento);
+}
