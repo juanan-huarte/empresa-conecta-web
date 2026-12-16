@@ -3,22 +3,163 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tarjeta de Producto</title>
+  <title>CONECTA — Simulador Interactivo</title>
   <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
-  <article class="tarjeta-app">
-    <header>
-      <span class="etiqueta">VERSIÓN 1.0</span>
+
+  <section class="simulador-conecta" aria-label="Simulador interactivo de la plataforma CONECTA">
+    <!-- Controles de cambio de rol -->
+    <input type="radio" name="vista-rol" id="rol-alumno" checked>
+    <input type="radio" name="vista-rol" id="rol-profesor">
+    <input type="radio" name="vista-rol" id="rol-directiva">
+
+    <!-- Cabecera de la App -->
+    <header class="sim-header">
+      <div class="sim-marca">
+        <div class="sim-puntos"><span></span><span></span><span></span></div>
+        <span class="sim-titulo">CONECTA</span>
+        <span class="sim-badge">v1.0 GRATUITA</span>
+      </div>
+
+      <nav class="sim-tabs" aria-label="Seleccionar perspectiva de usuario">
+        <label for="rol-alumno">Alumno</label>
+        <label for="rol-profesor">Profesor</label>
+        <label for="rol-directiva">Directiva</label>
+      </nav>
     </header>
-    <section>
-      <h3>CONECTA</h3>
-      <p>CONECTA es una plataforma educativa virtual gratuita que funciona como un sistema de gestión de clases y aprendizaje.
-Permite agrupar la enseñanza y el aprendizaje tanto en entornos presenciales como a distancia. Además, permite a los profesores aportar apuntes y consejos para los alumnos a través de la plataforma, permitiendo a estos acceder siempre al material.
-Conecta está dirigido tanto a profesores y directiva como a alumnos.</p>
-      <a href="#contacto" class="boton-app">Solicitar demo</a>
-    </section>
-  </article>
+
+    <div class="sim-body">
+      <!-- PERSPECTIVA 1: ALUMNO -->
+      <article class="vista-panel panel-alumno">
+        <aside class="sim-sidebar">
+          <div>
+            <div class="sidebar-rol-tag">Vista Alumnado</div>
+            <ul class="sim-menu">
+              <li class="activo">Mis Clases</li>
+              <li>Apuntes 24/7</li>
+              <li>Calendario</li>
+              <li>Consejos</li>
+            </ul>
+          </div>
+          <div class="sim-estado">Modalidad: Presencial + Online sincronizada</div>
+        </aside>
+
+        <div class="sim-contenido">
+          <div>
+            <h3>Tu aula siempre disponible</h3>
+            <p class="sim-subtitulo">Accede desde cualquier dispositivo a tus asignaturas, descarga apuntes verificados por tus docentes y sigue tu calendario de entregas sin perderte nada.</p>
+          </div>
+
+          <div class="sim-grid-cards">
+            <div class="mini-card">
+              <strong>Apuntes y esquemas</strong>
+              <span>Material siempre accesible incluso si faltas a clase.</span>
+            </div>
+            <div class="mini-card">
+              <strong>Calendario unificado</strong>
+              <span>Exámenes, tareas y avisos en un único panel.</span>
+            </div>
+            <div class="mini-card">
+              <strong>Consejos de estudio</strong>
+              <span>Recomendaciones directas de cada profesor.</span>
+            </div>
+          </div>
+
+          <div class="sim-footer-bar">
+            <span class="sim-nota">Cambia de rol arriba para explorar otras vistas</span>
+            <a href="https://sites.google.com/g.educaand.es/web-conecta/contacto" class="boton-demo">Probar demo</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- PERSPECTIVA 2: PROFESOR -->
+      <article class="vista-panel panel-profesor">
+        <aside class="sim-sidebar">
+          <div>
+            <div class="sidebar-rol-tag">Vista Docente</div>
+            <ul class="sim-menu">
+              <li class="activo">Mis Grupos</li>
+              <li>Subir Apuntes</li>
+              <li>Planificador</li>
+              <li>Tutorías</li>
+            </ul>
+          </div>
+          <div class="sim-estado">Sincronización instantánea con el alumnado</div>
+        </aside>
+
+        <div class="sim-contenido">
+          <div>
+            <h3>Gestión ágil de clases y materiales</h3>
+            <p class="sim-subtitulo">Centraliza la enseñanza presencial y a distancia. Comparte apuntes, publica consejos prácticos y mantén al grupo al día en segundos.</p>
+          </div>
+
+          <div class="sim-grid-cards">
+            <div class="mini-card">
+              <strong>Repositorio de aula</strong>
+              <span>Sube temas y recursos ordenados por evaluación.</span>
+            </div>
+            <div class="mini-card">
+              <strong>Aula híbrida</strong>
+              <span>Mismo entorno para clase física y seguimiento remoto.</span>
+            </div>
+            <div class="mini-card">
+              <strong>Guía al estudiante</strong>
+              <span>Publica pautas clave antes de cada prueba.</span>
+            </div>
+          </div>
+
+          <div class="sim-footer-bar">
+            <span class="sim-nota">Cambia de rol arriba para explorar otras vistas</span>
+            <a href="https://sites.google.com/g.educaand.es/web-conecta/contacto" class="boton-demo">Solicitar acceso docente</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- PERSPECTIVA 3: DIRECTIVA -->
+      <article class="vista-panel panel-directiva">
+        <aside class="sim-sidebar">
+          <div>
+            <div class="sidebar-rol-tag">Vista Directiva</div>
+            <ul class="sim-menu">
+              <li class="activo">Panel Centro</li>
+              <li>Departamentos</li>
+              <li>Calendario Escolar</li>
+              <li>Avisos</li>
+            </ul>
+          </div>
+          <div class="sim-estado">Licencia 100% gratuita para centros</div>
+        </aside>
+
+        <div class="sim-contenido">
+          <div>
+            <h3>Coordinación integral del centro educativo</h3>
+            <p class="sim-subtitulo">Unifica la comunicación entre claustro, alumnado y equipo directivo sin costes de licencia ni configuraciones complejas.</p>
+          </div>
+
+          <div class="sim-grid-cards">
+            <div class="mini-card">
+              <strong>Cero costes</strong>
+              <span>Plataforma educativa virtual totalmente gratuita.</span>
+            </div>
+            <div class="mini-card">
+              <strong>Visión global</strong>
+              <span>Organización estructurada por cursos y etapas.</span>
+            </div>
+            <div class="mini-card">
+              <strong>Continuidad educativa</strong>
+              <span>Transición inmediata entre presencial y online.</span>
+            </div>
+          </div>
+
+          <div class="sim-footer-bar">
+            <span class="sim-nota">Cambia de rol arriba para explorar otras vistas</span>
+            <a href="https://sites.google.com/g.educaand.es/web-conecta/contacto" class="boton-demo">Implementar en mi centro</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
 
 </body>
 </html>
